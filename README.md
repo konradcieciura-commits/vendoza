@@ -1,2 +1,2 @@
 # vendoza
-Ogólnopolski portal ogłoszeniowy VENDOZA
+Ogólnopolski portal ogłoszeniowy VENDOZA 
